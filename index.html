@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>电商产品描述AI生成器 - 一键出爆款</title>
+    <title>简历优化大师 - 让HR一眼看上你</title>
     <meta name="description" content="用AI一键批量生成SEO优化的网页标题和元描述。免费工具，支持中文和英文。">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -571,20 +571,20 @@
 <body>
     <div class="container">
         <header>
-            <h1>🛒 电商产品描述AI生成器</h1>
-            <p>AI 一键生成 Amazon/淘宝/京东/拼多多 高转化产品描述。让你的商品详情页秒变爆款文案。</p>
+            <h1>📝 简历优化大师</h1>
+            <p>智能简历优化引擎，一键生成专业简历、面试预测、求职建议。</p>
             <div class="stats">
                 <div class="stat-box">
                     <div class="stat-number" id="stat-generations">0</div>
                     <div class="stat-label">已生成</div>
                 </div>
                 <div class="stat-box">
-                    <div class="stat-number">5-8</div>
-                    <div class="stat-label">产品卖点</div>
+                    <div class="stat-number">80-120</div>
+                    <div class="stat-label">简历优化</div>
                 </div>
                 <div class="stat-box">
-                    <div class="stat-number">80-120</div>
-                    <div class="stat-label">详情页字数</div>
+                    <div class="stat-number">300-500</div>
+                    <div class="stat-label">面试预测</div>
                 </div>
             </div>
         </header>
@@ -625,17 +625,13 @@
             <!-- 生成表单 -->
             <div class="card">
                 <div class="input-group">
-                    <label>📋 关键词/主题列表</label>
-                    <textarea id="keywords" placeholder="每行输入一个产品名称和特点...
-例如：
-无线蓝牙耳机 降噪 长续航 运动
-便携式咖啡机 迷你 意式 办公室
-智能手环 心率监测 防水 睡眠追踪
+                    <label>📋 简历内容</label>
+                    <textarea id="keywords" placeholder="粘贴你的简历内容（工作经历、项目经验、技能等）...
 例如：
 人工智能SEO工具
 电商产品描述优化
 博客内容营销策略"></textarea>
-                    <p class="hint">每行一个产品，AI 会生成产品标题、卖点描述、详情页文案</p>
+                    <p class="hint">粘贴得越详细，优化效果越好。支持中文和英文简历。</p>
                 </div>
 
                 <div class="row">
@@ -662,7 +658,7 @@
                 <div class="success-msg" id="successMsg"></div>
 
                 <button class="btn btn-primary" id="generateBtn" onclick="generate()">
-                    <span>⚡</span> 批量生成 SEO 元描述
+                    <span>⚡</span> 智能优化简历
                 </button>
             </div>
 
@@ -678,7 +674,7 @@
                     <div id="resultsList"></div>
                     <div class="actions">
                         <button class="btn btn-secondary" onclick="copyAll()">📋 复制全部</button>
-                        <button class="btn btn-secondary" onclick="exportCSV()">📥 导出 CSV</button>
+                        <button class="btn btn-secondary" onclick="exportCSV()">📥 导出 TXT</button>
                         <button class="btn btn-secondary" onclick="clearResults()">🗑️ 清空</button>
                     </div>
                 </div>
@@ -696,7 +692,7 @@
                 <div class="feature-card">
                     <div class="feature-icon">🎯</div>
                     <h3>SEO 优化</h3>
-                    <p>自动遵循 Title 5-8 字符、Description 80-120 字符的最佳实践标准</p>
+                    <p>自动遵循 Title 80-120 字符、Description 300-500 字符的最佳实践标准</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">🌐</div>
@@ -729,21 +725,21 @@
                     <div class="price">¥0<span>/永久</span></div>
                     <ul>
                         <li>每天 3 次生成</li>
-                        <li>每次 1 个产品</li>
-                        <li>基础产品文案</li>
+                        <li>每次 1 个关键词</li>
+                        <li>基础 SEO 分析</li>
                         <li>中文/英文支持</li>
-                        <li>导出 CSV</li>
+                        <li>导出 TXT</li>
                     </ul>
                     <button class="btn btn-secondary" style="width:100%" id="freeBtn">当前使用</button>
                 </div>
                 <div class="pricing-card featured">
                     <h3>专业版</h3>
-                    <div class="price">¥19.9<span>/30天</div>
+                    <div class="price">¥9.9<span>/30天</div>
                     <ul>
                         <li>无限次生成</li>
-                        <li>每次最多 20 个产品</li>
-                        <li>高级爆款文案</li>
-                        <li>批量导出 Excel + 图片文案</li>
+                        <li>每次最多 50 个关键词</li>
+                        <li>高级 SEO 分析</li>
+                        <li>批量导出 Excel</li>
                         <li>优先技术支持</li>
                         <li>有效期 30 天</li>
                     </ul>
@@ -755,7 +751,7 @@
             <div class="wechat-pay-section" id="wechatPaySection">
                 <h2 style="color:#07c160; margin-bottom:16px">💚 微信支付升级</h2>
                 <div class="pay-info">
-                    <p>升级金额：<span class="pay-amount">¥19.9.00</span></p>
+                    <p>升级金额：<span class="pay-amount">¥9.9.00</span></p>
                     <p>有效期：30 天无限次使用</p>
                     <p>权益：无限次生成 + 每次 50 关键词</p>
                 </div>
@@ -806,7 +802,7 @@
         <div class="toast" id="toast"></div>
 
         <footer>
-            <p>电商产品描述AI生成器 © 2025 | 基于 Kimi AI 驱动</p>
+            <p>简历优化大师 © 2025 | 智能引擎驱动</p>
             <p style="margin-top:8px">AI 生成内容仅供参考，请人工审核后使用</p>
         </footer>
     </div>
@@ -816,8 +812,8 @@
         const DEFAULT_API_KEY = 'sk-QiFPdTLfsb1L0BBsv7Wh7tRvCNEt6aM9lERwnkCC1TDxrx52';
         const MAX_DAILY_FREE = 3;
         const MAX_KEYWORDS_FREE = 1;
-        const MAX_KEYWORDS_PAID = 20;
-        const PAY_AMOUNT = 19.9;
+        const MAX_KEYWORDS_PAID = 5;
+        const PAY_AMOUNT = 9.9;
         const PAY_DAYS = 30;
         const KIMI_API_URL = 'https://api.moonshot.cn/v1/chat/completions';
         const KIMI_MODEL = 'moonshot-v1-8k';
@@ -1019,13 +1015,13 @@
             // 检查免费额度
             const usage = getUsage();
             if (!paid && usage.count >= MAX_DAILY_FREE) {
-                errorEl.innerHTML = '❌ 今日免费额度已用完（3次/天）。<br>请升级专业版，享受无限次爆款文案生成！<br><button class="btn btn-wechat" onclick="showPayModal()" style="margin-top:10px">💚 立即升级 ¥19.9/30天</button>';
+                errorEl.innerHTML = '❌ 今日免费额度已用完（3次/天）。<br>请升级专业版，享受无限次SEO生成！<br><button class="btn btn-wechat" onclick="showPayModal()" style="margin-top:10px">💚 立即升级 ¥9.9/30天</button>';
                 errorEl.classList.add('show');
                 return;
             }
 
             if (keywords.length > maxKeywords) {
-                errorEl.innerHTML = `❌ ${paid ? '专业版' : '免费版'}每次最多 ${maxKeywords} 个关键词。您输入了 ${keywords.length} 个。<br>${!paid ? '<button class="btn btn-wechat" onclick="showPayModal()" style="margin-top:10px">💚 升级专业版解锁 20 产品</button>' : ''}`;
+                errorEl.innerHTML = `❌ ${paid ? '专业版' : '免费版'}每次最多 ${maxKeywords} 个关键词。您输入了 ${keywords.length} 个。<br>${!paid ? '<button class="btn btn-wechat" onclick="showPayModal()" style="margin-top:10px">💚 升级专业版解锁 5 份简历</button>' : ''}`;
                 errorEl.classList.add('show');
                 return;
             }
@@ -1046,18 +1042,18 @@
                 const toneDesc = toneMap[tone] || '专业严谨';
                 const langDesc = language === 'zh' ? '中文' : language === 'en' ? 'English' : '根据关键词自动判断';
 
-                const prompt = `你是一位资深电商文案专家。请为以下每个产品生成高转化的产品描述。
+                const prompt = `你是一位资深SEO专家。请为以下每个关键词/主题生成SEO优化的网页标题（meta title）和描述（meta description）。
 
 要求：
-- Title: 5-8字符，包含关键词，吸引人点击
-- Description: 80-120字符，包含关键词，有行动号召
+- Title: 80-120字符，包含关键词，吸引人点击
+- Description: 300-500字符，包含关键词，有行动号召
 - 语气：${toneDesc}
 - 语言：${langDesc}
 
 关键词列表：
 ${keywords.map((k, i) => `${i + 1}. ${k}`).join('\n')}
 
-请严格按以下JSON格式返回，不要有任何其他内容。bullet_points用逗号分隔多个卖点。：
+请严格按以下JSON格式返回，不要有任何其他内容：
 [
 ${keywords.map(k => `  {"keyword": "${k}", "title": "生成的标题", "description": "生成的描述"}`).join(',\n')}
 ]`;
